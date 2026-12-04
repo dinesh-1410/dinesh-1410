@@ -14,5 +14,3 @@ I'm interested in models that predict how biological systems respond to interven
 - [NGS-Bioinformatics-POSTECH](https://github.com/dinesh-1410/NGS-Bioinformatics-POSTECH): reanalysis of a published influenza RNA-seq study, from read QC and STAR alignment to DESeq2 and limma.
 - [Deep-Natural-Language-Processing---POSTECH](https://github.com/dinesh-1410/Deep-Natural-Language-Processing---POSTECH): decoding strategies for DistilBART summarisation, written from scratch, with a custom ROUGE evaluation.
 - [RL-GAMES-A.I.Club](https://github.com/dinesh-1410/RL-GAMES-A.I.Club): deep RL algorithms (DQN and others) implemented from scratch on Gymnasium environments.
-
-[LinkedIn](https://linkedin.com/in/dinesh-saggurthi)
